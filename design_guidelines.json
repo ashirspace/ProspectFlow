@@ -1,0 +1,88 @@
+{
+  "project_context": {
+    "domain": "Sales Productivity & Outreach Automation Dashboard",
+    "target_audience": "Sales operators, SDRs, marketing professionals",
+    "vibe": "Distinctive, premium, high information density, opinionated, fast"
+  },
+  "design_system": {
+    "theme": "Light Mode",
+    "archetype": "Archetype 4 (Swiss & High-Contrast)",
+    "typography": {
+      "headings": {
+        "font_family": "Cabinet Grotesk, sans-serif",
+        "weight": "700",
+        "tracking": "tracking-tight",
+        "instruction": "Avoid Inter/Roboto. Use Cabinet Grotesk for all primary headers."
+      },
+      "body": {
+        "font_family": "Satoshi, sans-serif",
+        "weight": "400",
+        "instruction": "Use for lists, forms, and general UI density."
+      },
+      "monospace": {
+        "font_family": "JetBrains Mono, monospace",
+        "instruction": "Strictly for numbers, metrics, and code/template variables (e.g. {{first_name}})."
+      }
+    },
+    "colors": {
+      "background": {
+        "app": "#F4F4F5",
+        "surface": "#FFFFFF",
+        "surface_hover": "#FAFAFA"
+      },
+      "text": {
+        "primary": "#09090B",
+        "secondary": "#52525B",
+        "tertiary": "#A1A1AA"
+      },
+      "border": {
+        "default": "#E4E4E7",
+        "focus": "#002FA7"
+      },
+      "accents": {
+        "primary": "#002FA7",
+        "primary_hover": "#00227A",
+        "danger": "#E34234",
+        "success": "#10B981",
+        "warning": "#F59E0B"
+      }
+    },
+    "layout_and_spacing": {
+      "grid_system": "Mode B: 'Control Room' grid.",
+      "container": "max-w-[1600px] w-full mx-auto",
+      "padding": "p-4 or p-6 for inner containers.",
+      "gap": "gap-4 or gap-6 for tight dense arrays.",
+      "borders": "Expose the skeleton. Rely on 1px solid borders (border-zinc-200) instead of shadows to separate content.",
+      "radii": "rounded-none or rounded-sm. No soft or pill-shaped containers.",
+      "shadows": "shadow-none. Flat UI."
+    },
+    "components": {
+      "buttons": "Square or 2px radius. Primary: bg-[#09090B] or bg-[#002FA7] text-white. Hover: -translate-y-[1px].",
+      "inputs": "bg-white border border-zinc-200 focus:border-[#002FA7] focus:ring-1 focus:ring-[#002FA7] rounded-sm.",
+      "cards": "bg-white border border-zinc-200. Header separated by border-b. No shadow.",
+      "tables": "Dense. text-sm. border-collapse. Header uppercase text-xs text-zinc-500.",
+      "badges": "Sharp corners. Subdued backgrounds with high-contrast text. Example: bg-green-100 text-green-900.",
+      "dialogs": "backdrop-blur-md bg-zinc-900/20. Sharp dialog box, border border-zinc-200."
+    }
+  },
+  "views_and_features": {
+    "navigation": "Sidebar layout. Dark mode (bg-zinc-950) to contrast the stark white app canvas, OR stark white with a 1px right border. Use active indicator lines (border-l-2 border-[#002FA7]).",
+    "dashboard": "North Star metric dominates top left (e.g., text-5xl JetBrains Mono). Use progressive disclosure (tabs for deep dives). Include an 'Actionable Insights' or 'To-Do' list on the right rail.",
+    "unified_inbox": "3-column layout. Col 1 (20%): Folders/Smart Labels. Col 2 (30%): Thread list (compact, distinct tags for 'OOO', 'Objection'). Col 3 (50%): Conversation view, minimalist email client feel with inline AI composer at the bottom. Messages separated by 1px borders.",
+    "campaign_builder": "Vertical wizard. Nodes connected by a vertical 1px line showing 'Email 1', 'Wait 2 days', 'LinkedIn Message'. Minimalist cards for each step.",
+    "lead_management": "High-density data table. Sticky headers. Checkboxes for bulk actions. Quick-action popover on row hover.",
+    "approval_queue": "Split screen. Left: AI draft with editable content. Right: Prospect CRM data (Company, Title, Recent Activity). Primary CTA: 'Approve & Queue'.",
+    "auth": "Split screen. Left side: Abstract architectural background image. Right side: Stark, minimalist login form. Only ask for work email."
+  },
+  "media_assets": {
+    "auth_background": "https://images.pexels.com/photos/3062948/pexels-photo-3062948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "user_avatar_1": "https://images.pexels.com/photos/31869537/pexels-photo-31869537.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "user_avatar_2": "https://images.pexels.com/photos/26872232/pexels-photo-26872232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "icons": "Use lucide-react. For integration logos (Gmail, LinkedIn), use react-icons (e.g. FcGoogle, FaLinkedin)."
+  },
+  "technical_rules": {
+    "file_type": "Use .js files (JSX) instead of .tsx.",
+    "testing": "MANDATORY: Add data-testid attributes to all interactive elements, buttons, and form inputs (e.g., data-testid='login-submit').",
+    "styling": "Use pure HTML + Tailwind for structural layouts. Use Shadcn (customized to remove generic Vercel look) for complex interactive elements (Select, Dialog, DatePicker)."
+  }
+}
